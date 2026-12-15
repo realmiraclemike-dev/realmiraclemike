@@ -96,6 +96,6 @@ The apex should return `75.2.60.5`. `www` should return your `*.netlify.app` hos
 
 ## Links
 
-- Discord: https://discord.gg/uW8GpChfk
+- Discord: https://discord.gg/fwNerrMkGg
 - X: https://x.com/realmiraclemike
 - Instagram: https://instagram.com/realmiraclemichael

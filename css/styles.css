@@ -94,17 +94,17 @@ body {
 
 .palm {
   position: absolute;
-  top: 8px;
-  width: 132px;
+  top: -10px;
+  width: 176px;
   height: auto;
 }
 
 .palm-left {
-  left: -48px;
+  left: -52px;
 }
 
 .palm-right {
-  right: -48px;
+  right: -52px;
   transform: scaleX(-1);
 }
 
@@ -323,16 +323,16 @@ body {
   }
 
   .palm {
-    top: 28px;
-    width: 210px;
+    top: 4px;
+    width: 270px;
   }
 
   .palm-left {
-    left: calc(50% - 490px);
+    left: calc(50% - 340px);
   }
 
   .palm-right {
-    right: calc(50% - 490px);
+    right: calc(50% - 340px);
   }
 
   .horizon {
