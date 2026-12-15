@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Miracle Mike">
+  <title>Miracle Mike</title>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="#7DD3FC" stroke="#0B1F4D" stroke-width="4"/>
+  <path fill="#FF8A3D" transform="translate(2 2.5)" d="M14 49V16.5L32 33l18-16.5V49h-8.2V30.2L32 41.2 22.2 30.2V49z"/>
+  <path fill="#0B1F4D" d="M14 47.5V15L32 31.5 50 15v32.5h-8.2V28.7L32 39.7 22.2 28.7V47.5z"/>
+</svg>
