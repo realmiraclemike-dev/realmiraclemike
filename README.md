@@ -94,6 +94,15 @@ dig +short www.realmiraclemike.com CNAME
 
 The apex should return `75.2.60.5`. `www` should return your `*.netlify.app` host.
 
+## Update official picks
+
+The front page has an **Official picks** card under the logo. To swap in the next card:
+
+1. Edit the marked `OFFICIAL PICKS` block in [`index.html`](index.html): week, matchup, kickoff, plays, and odds.
+2. Put the new PDF and page images in [`assets/picks/`](assets/picks/). Use dated filenames so cached copies do not stick around.
+3. Point the page-image and PDF links at the new files.
+4. Leave the logo, Discord / X / Instagram buttons, and footer disclaimer as they are.
+
 ## Links
 
 - Discord: https://discord.gg/fwNerrMkGg
